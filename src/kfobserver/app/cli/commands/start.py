@@ -173,7 +173,7 @@ def runObserver(args, expire=0.0):
 
     hby = None
     try:
-        if aeid is None:
+        if not aeid:
             hby = Habery(name=args.name, base=args.base, bran=args.bran, cf=cf, version=Vrsn_2_0)
         else:
             if not args.bran and noPrompt:
